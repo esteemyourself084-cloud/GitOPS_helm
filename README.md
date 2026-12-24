@@ -26,6 +26,10 @@ flowchart LR
 - **Database:** keeps its data on an EBS volume through a persistent volume claim
 - **Ingress:** creates an AWS Application Load Balancer that sends HTTP to HTTPS
 
+The application running on EKS, healthy and in sync with this repository:
+
+![Argo CD showing the vprofile application as Healthy and Synced, with all four pods running](docs/images/argocd-healthy.png)
+
 ## How a new version is released
 
 1. A change is merged in `GitOPS_app`.
